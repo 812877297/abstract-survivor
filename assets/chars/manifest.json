@@ -1,0 +1,1607 @@
+{
+  "version": "4.1.0",
+  "project": "抽象割草・绷不住了 — 角色美术资源规范",
+  "updated": "2026-12-17",
+  "style": "Q版卡通漫画风 / 2.5D 质感 / 大头小身体（约 1:2.2）/ 透明背景 / 统一粗描边、统一左上主光与地面投影 / 紫黑世界观 + 高饱和角色主色 / 6 名核心角色 + 1 名隐藏角色「幕后老板」（独立全套素材，已替换占位徽章）",
+  "naming": "<id>/{portrait,avatar,card,battle,icons}/<file>.png；皮肤预览 <id>/skins/skin_<0|1|2>.png；动作序列帧 <id>/sprites/<idle|move|attack|hurt|death|victory>.png + sprites.json",
+  "characters": {
+    "worker": {
+      "name": "打工人",
+      "title": "绝境打工人",
+      "rarity": "common",
+      "accent": "#FFB020",
+      "accent2": "#FFF7E0",
+      "dir": "assets/chars/worker/",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "classic",
+            "name": "经典员工",
+            "badge": "经",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#FFB020",
+            "fx2": "#FFD23F",
+            "bob": 1,
+            "victory": "jump",
+            "desc": "白衬衫 + 歪领带，最原始的打工魂",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 1,
+            "id": "moyu",
+            "name": "摸鱼员工",
+            "badge": "鱼",
+            "preview": "skins/skin_1.png",
+            "cssFilter": "hue-rotate(155deg) saturate(1.05)",
+            "fx": "#2ED3B7",
+            "fx2": "#7DF9FF",
+            "bob": 0.8,
+            "victory": "sway",
+            "desc": "青蓝配色，工牌背面写着「勿扰」",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 2,
+            "id": "gold",
+            "name": "金牌员工",
+            "badge": "金",
+            "preview": "skins/skin_2.png",
+            "cssFilter": "sepia(0.28) saturate(1.55) hue-rotate(-12deg) brightness(1.04)",
+            "fx": "#FFD23F",
+            "fx2": "#FF8A00",
+            "bob": 1.15,
+            "victory": "flex",
+            "desc": "镀金衬衫，老板看了都沉默",
+            "previewSize": [
+              180,
+              240
+            ]
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/worker/sprites/"
+    },
+    "moyu": {
+      "name": "摸鱼大师",
+      "title": "带薪摸鱼王",
+      "rarity": "rare",
+      "accent": "#2ED3B7",
+      "accent2": "#C8FFF4",
+      "dir": "assets/chars/moyu/",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "mint",
+            "name": "薄荷摸鱼",
+            "badge": "鱼",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#2ED3B7",
+            "fx2": "#7DF9FF",
+            "bob": 0.9,
+            "victory": "sway",
+            "desc": "原味薄荷绿，懒散得刚刚好",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 1,
+            "id": "deep",
+            "name": "深海摸鱼",
+            "badge": "海",
+            "preview": "skins/skin_1.png",
+            "cssFilter": "hue-rotate(35deg) saturate(1.12)",
+            "fx": "#3B82F6",
+            "fx2": "#67E8F9",
+            "bob": 0.75,
+            "victory": "sway",
+            "desc": "深海蓝调，耳机里放着海浪白噪音",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 2,
+            "id": "peach",
+            "name": "蜜桃摸鱼",
+            "badge": "桃",
+            "preview": "skins/skin_2.png",
+            "cssFilter": "hue-rotate(160deg) saturate(1.16)",
+            "fx": "#FF8FB1",
+            "fx2": "#FFD1DC",
+            "bob": 1.0,
+            "victory": "twirl",
+            "desc": "蜜桃限定款，带薪摸鱼也要甜",
+            "previewSize": [
+              180,
+              240
+            ]
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/moyu/sprites/"
+    },
+    "kb": {
+      "name": "键盘战神",
+      "title": "键盘武神",
+      "rarity": "epic",
+      "accent": "#4D96FF",
+      "accent2": "#C4B5FD",
+      "dir": "assets/chars/kb/",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "electric",
+            "name": "电光蓝紫",
+            "badge": "电",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#4D96FF",
+            "fx2": "#A855F7",
+            "bob": 1.05,
+            "victory": "flex",
+            "desc": "默认装甲，键帽亮得像加班的眼睛",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 1,
+            "id": "lava",
+            "name": "熔岩战甲",
+            "badge": "熔",
+            "preview": "skins/skin_1.png",
+            "cssFilter": "hue-rotate(150deg) saturate(1.2)",
+            "fx": "#FF5A1F",
+            "fx2": "#FFD23F",
+            "bob": 1.1,
+            "victory": "jump",
+            "desc": "过载发热，每一键都带火星",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 2,
+            "id": "aurora",
+            "name": "极光战神",
+            "badge": "光",
+            "preview": "skins/skin_2.png",
+            "cssFilter": "hue-rotate(-80deg) saturate(1.12)",
+            "fx": "#22D3EE",
+            "fx2": "#86EFAC",
+            "bob": 1.0,
+            "victory": "twirl",
+            "desc": "极光青绿，冷静到可怕的手速",
+            "previewSize": [
+              180,
+              240
+            ]
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/kb/sprites/"
+    },
+    "baba": {
+      "name": "甲方爸爸",
+      "title": "尊贵的甲方",
+      "rarity": "epic",
+      "accent": "#FF9F1C",
+      "accent2": "#C084FC",
+      "dir": "assets/chars/baba/",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "gold",
+            "name": "黄金老板",
+            "badge": "金",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#FFD23F",
+            "fx2": "#A855F7",
+            "bob": 1.1,
+            "victory": "laugh",
+            "desc": "经典皇家紫金，气场两米八",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 1,
+            "id": "night",
+            "name": "暗夜紫金",
+            "badge": "夜",
+            "preview": "skins/skin_1.png",
+            "cssFilter": "hue-rotate(18deg) saturate(1.12) brightness(0.98)",
+            "fx": "#7C3AED",
+            "fx2": "#FDE68A",
+            "bob": 1.0,
+            "victory": "laugh",
+            "desc": "深夜会议室限定，压迫感加倍",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 2,
+            "id": "jade",
+            "name": "翡翠富豪",
+            "badge": "翠",
+            "preview": "skins/skin_2.png",
+            "cssFilter": "hue-rotate(110deg) saturate(1.08)",
+            "fx": "#10B981",
+            "fx2": "#FDE047",
+            "bob": 1.2,
+            "victory": "flex",
+            "desc": "翡翠绿西装，甲方也要讲环保",
+            "previewSize": [
+              180,
+              240
+            ]
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/baba/sprites/"
+    },
+    "beng": {
+      "name": "蚌埠住了",
+      "title": "情绪稳定（已崩）",
+      "rarity": "legend",
+      "accent": "#FF5A1F",
+      "accent2": "#FFD23F",
+      "dir": "assets/chars/beng/",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "boom",
+            "name": "爆红崩溃",
+            "badge": "爆",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#FF3B30",
+            "fx2": "#FFD23F",
+            "bob": 1.25,
+            "victory": "shake",
+            "desc": "原味崩溃，情绪浓度 100%",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 1,
+            "id": "lemon",
+            "name": "柠檬爆裂",
+            "badge": "柠",
+            "preview": "skins/skin_1.png",
+            "cssFilter": "hue-rotate(38deg) saturate(1.18)",
+            "fx": "#FDE047",
+            "fx2": "#FB923C",
+            "bob": 1.2,
+            "victory": "jump",
+            "desc": "酸到变形，炸起来是黄色闪电",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 2,
+            "id": "bluescreen",
+            "name": "蓝屏死机",
+            "badge": "蓝",
+            "preview": "skins/skin_2.png",
+            "cssFilter": "hue-rotate(160deg) saturate(1.06)",
+            "fx": "#38BDF8",
+            "fx2": "#A855F7",
+            "bob": 1.1,
+            "victory": "twirl",
+            "desc": "系统错误 0x00000绷，彻底死机",
+            "previewSize": [
+              180,
+              240
+            ]
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/beng/sprites/"
+    },
+    "retire": {
+      "name": "退休员工",
+      "title": "返聘老干部",
+      "rarity": "legend",
+      "accent": "#2F6B4F",
+      "accent2": "#FFD23F",
+      "dir": "assets/chars/retire/",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "forest",
+            "name": "墨绿悠闲",
+            "badge": "茶",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#2F6B4F",
+            "fx2": "#FFD23F",
+            "bob": 0.85,
+            "victory": "sway",
+            "desc": "墨绿夹克配保温杯，养生局天花板",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 1,
+            "id": "golden",
+            "name": "金色晚年",
+            "badge": "金",
+            "preview": "skins/skin_1.png",
+            "cssFilter": "sepia(0.35) saturate(1.5) brightness(1.06)",
+            "fx": "#FFD23F",
+            "fx2": "#F97316",
+            "bob": 0.95,
+            "victory": "laugh",
+            "desc": "金光闪闪，退休金到账的快乐",
+            "previewSize": [
+              180,
+              240
+            ]
+          },
+          {
+            "index": 2,
+            "id": "spring",
+            "name": "桃李春风",
+            "badge": "春",
+            "preview": "skins/skin_2.png",
+            "cssFilter": "hue-rotate(-12deg) saturate(1.22) brightness(1.04)",
+            "fx": "#F472B6",
+            "fx2": "#86EFAC",
+            "bob": 0.9,
+            "victory": "twirl",
+            "desc": "桃李满天下，扇子一摇春风来",
+            "previewSize": [
+              180,
+              240
+            ]
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/retire/sprites/"
+    },
+    "chairman": {
+      "name": "幕后老板",
+      "title": "隐藏 · 终极画饼师",
+      "rarity": "legend",
+      "stars": 5,
+      "accent": "#FACC15",
+      "accent2": "#7C3AED",
+      "dir": "assets/chars/chairman/",
+      "placeholder": false,
+      "note": "V4.0 已替换皇冠占位图：使用 AI 生成原图 → MediaKit 抠图得到透明底主体 → 规范化产出透明背景立绘/头像/卡片/战斗模型/技能图标/三套皮肤/图集/六动作序列帧；battle/raw.png 为 1536×1536 原始生成图（仅存档，运行时不加载、不打包进小游戏）。",
+      "assets": {
+        "portrait": {
+          "path": "portrait/portrait.png",
+          "size": [
+            450,
+            600
+          ],
+          "use": "角色选择页大立绘 / 展示"
+        },
+        "avatar": {
+          "path": "avatar/avatar.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "游戏 HUD 头像 / 列表头像"
+        },
+        "card": {
+          "path": "card/card.png",
+          "size": [
+            160,
+            160
+          ],
+          "use": "角色卡片头像 / 列表剪影"
+        },
+        "battle": {
+          "path": "battle/model.png",
+          "size": [
+            256,
+            256
+          ],
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "use": "战斗小人（45° 斜俯视）"
+        },
+        "skill": {
+          "path": "icons/skill.png",
+          "size": [
+            128,
+            128
+          ],
+          "use": "专属技能图标 / 技能按钮 / 技能释放特效"
+        },
+        "skins": [
+          {
+            "index": 0,
+            "id": "boss",
+            "name": "幕后老板",
+            "badge": "佬",
+            "preview": "skins/skin_0.png",
+            "cssFilter": [],
+            "fx": "#FFD23F",
+            "fx2": "#7C3AED",
+            "bob": 1.0,
+            "victory": "laugh"
+          },
+          {
+            "index": 1,
+            "id": "gold",
+            "name": "金主爸爸",
+            "badge": "金",
+            "preview": "skins/skin_1.png",
+            "cssFilter": [
+              "sepia(0.35)",
+              "saturate(1.6)",
+              "brightness(1.05)"
+            ],
+            "fx": "#FFD23F",
+            "fx2": "#FF8A00",
+            "bob": 1.05,
+            "victory": "flex"
+          },
+          {
+            "index": 2,
+            "id": "cyber",
+            "name": "赛博总裁",
+            "badge": "赛",
+            "preview": "skins/skin_2.png",
+            "cssFilter": [
+              "hue-rotate(175deg)",
+              "saturate(1.3)"
+            ],
+            "fx": "#22D3EE",
+            "fx2": "#A855F7",
+            "bob": 1.1,
+            "victory": "twirl"
+          }
+        ]
+      },
+      "sprites": {
+        "dir": "sprites/",
+        "meta": "sprites/sprites.json",
+        "actions": {
+          "idle": {
+            "file": "sprites/idle.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 6,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "待机呼吸"
+          },
+          "move": {
+            "file": "sprites/move.png",
+            "frames": 8,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 12,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "移动分腿跑动"
+          },
+          "attack": {
+            "file": "sprites/attack.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 16,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "攻击蓄力挥出"
+          },
+          "hurt": {
+            "file": "sprites/hurt.png",
+            "frames": 4,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "受伤踉跄"
+          },
+          "death": {
+            "file": "sprites/death.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 8,
+            "loop": false,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "倒地退场"
+          },
+          "victory": {
+            "file": "sprites/victory.png",
+            "frames": 6,
+            "frameW": 256,
+            "frameH": 256,
+            "fps": 10,
+            "loop": true,
+            "anchor": [
+              0.5,
+              0.86
+            ],
+            "desc": "胜利欢呼"
+          }
+        }
+      },
+      "atlas": {
+        "file": "assets/chars/chairman/atlas.png",
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/chairman/atlas.webp",
+        "fileBytes": 395182,
+        "webpBytes": 110008
+      },
+      "thirdSkinUnlock": "mastery_lv4",
+      "spritesWebpDir": "assets/chars/chairman/sprites/"
+    }
+  },
+  "actions": {
+    "idle": {
+      "file": "sprites/idle.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 6,
+      "loop": true,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "desc": "待机呼吸"
+    },
+    "move": {
+      "file": "sprites/move.png",
+      "frames": 8,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 12,
+      "loop": true,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "desc": "移动分腿跑动"
+    },
+    "attack": {
+      "file": "sprites/attack.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "desc": "攻击蓄力挥出"
+    },
+    "hurt": {
+      "file": "sprites/hurt.png",
+      "frames": 4,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "desc": "受伤踉跄"
+    },
+    "death": {
+      "file": "sprites/death.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 8,
+      "loop": false,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "desc": "倒地退场"
+    },
+    "victory": {
+      "file": "sprites/victory.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "desc": "胜利欢呼"
+    }
+  },
+  "spritesheet": {
+    "enabled": true,
+    "mode": "per-character horizontal strip (每个动作一张横排 PNG，256×256 单帧)",
+    "frameSize": [
+      256,
+      256
+    ],
+    "anchor": [
+      0.5,
+      0.86
+    ],
+    "totalFramesPerCharacter": 36,
+    "actions": [
+      "idle",
+      "move",
+      "attack",
+      "hurt",
+      "death",
+      "victory"
+    ],
+    "runtime": "游戏内由 loadCharSprites() 预加载六张动作图；drawSpriteFrame() 按 SPR_META 帧率与循环规则取帧；加载失败自动回退原程序化骨骼动画",
+    "proceduralFallback": {
+      "note": "保留 v3.5 程序化动作作为兜底；序列帧就绪后优先使用独立动作图，不再用旋转/缩放/滤镜冒充动作。",
+      "idle": "呼吸缩放 ±3.2% + 上下浮动 1.8px",
+      "move": "15Hz 弹跳 + 倾斜 6.5°",
+      "attack": "前冲 10% + 主色弧光",
+      "hurt": "后仰 -0.16rad + 红闪",
+      "death": "0.6s 倒地旋转 + 灰度",
+      "victory": "按皮肤 victory 变体 + 彩屑"
+    }
+  },
+  "platforms": {
+    "web": "Canvas 2D，直接加载相对路径 PNG/WebP 图集与 sprites 序列帧；皮肤用 ctx.filter 实时换色",
+    "wechat_minigame": "Canvas 2D 兼容；platform/adapter.js 统一封装画布/图片/触摸/存储/音频/震动/分享/广告；minigame-wechat/ 为可运行最小验证工程（当前验证 6 帧 idle 序列帧 + 触摸 + 存储/生命周期），完整玩法移植见 docs/未完成事项说明.md",
+    "douyin_minigame": "同微信小游戏，minigame-douyin/ 独立工程与运行时差异处理；同样处于最小可运行验证阶段"
+  },
+  "balanceNote": "品质（普通/稀有/史诗/传说）只影响视觉与稀有度展示，角色强弱由战斗数值与被动单独控制；皮肤不改变任何数值。",
+  "optimization": "立绘/头像/卡片/技能图标走每角色 atlas.webp（WebP 探测失败自动回退 atlas.png）；六动作序列帧同时提供 PNG（256×256 横排，42 张 14,943,227 B）与透明 WebP（42 张 4,683,344 B，压缩比 31.3%），运行时代码优先加载 .webp、失败回退 .png；V4.1 按需加载：待机/移动优先，攻击/受伤/死亡/胜利按需触发；原始 AI 大图 chairman/battle/raw.png 不参与运行时与发布包。",
+  "atlas": {
+    "enabled": true,
+    "runtime": "网页运行时优先加载每角色 atlas.webp（quality 75，约 377KB 合计），不支持 WebP 时 onerror 自动回退 atlas.png；单图 PNG 与清单保留用于其他平台。",
+    "perCharacter": {
+      "worker": {
+        "file": "assets/chars/worker/atlas.png",
+        "bytes": 86368,
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/worker/atlas.webp",
+        "webpBytes": 51512
+      },
+      "moyu": {
+        "file": "assets/chars/moyu/atlas.png",
+        "bytes": 80025,
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/moyu/atlas.webp",
+        "webpBytes": 55300
+      },
+      "kb": {
+        "file": "assets/chars/kb/atlas.png",
+        "bytes": 114079,
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/kb/atlas.webp",
+        "webpBytes": 84900
+      },
+      "baba": {
+        "file": "assets/chars/baba/atlas.png",
+        "bytes": 110528,
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/baba/atlas.webp",
+        "webpBytes": 60440
+      },
+      "beng": {
+        "file": "assets/chars/beng/atlas.png",
+        "bytes": 112628,
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/beng/atlas.webp",
+        "webpBytes": 82190
+      },
+      "retire": {
+        "file": "assets/chars/retire/atlas.png",
+        "bytes": 95007,
+        "size": [
+          1018,
+          600
+        ],
+        "webp": "assets/chars/retire/atlas.webp",
+        "webpBytes": 52588
+      }
+    },
+    "combinedFile": {
+      "file": "assets/chars/atlas.png",
+      "bytes": 543723,
+      "size": [
+        1018,
+        3600
+      ],
+      "note": "六角色合并总图集（1018×3600），可用于其他平台打包/预览；网页运行时加载每角色独立图集以并行请求提速"
+    },
+    "rects": {
+      "portrait": [
+        0,
+        0,
+        450,
+        600
+      ],
+      "avatar": [
+        458,
+        0,
+        128,
+        128
+      ],
+      "card": [
+        594,
+        0,
+        160,
+        160
+      ],
+      "battle": [
+        762,
+        0,
+        256,
+        256
+      ],
+      "skill": [
+        458,
+        136,
+        128,
+        128
+      ]
+    },
+    "format": "PNG8 256 色（保留透明通道）",
+    "note": "每名角色 5 类素材合并为独立图集（1018×600）：atlas.webp（约 50–82KB，网页运行时优先）与 atlas.png（PNG8 约 78–111KB，回退/小游戏打包）。6 个文件并行加载替代原 30 张逐张请求。"
+  },
+  "v4Notes": {
+    "sixCoreCharacters": "六名核心角色轮廓与道具各不相同，全部为原创设计",
+    "actionAssets": "六名核心角色 + 幕后老板均产出 6 动作独立序列帧（共 7 角色 × 36 帧）",
+    "chairman": "隐藏角色幕后老板已使用独立立绘/模型/图标，不再使用皇冠占位图",
+    "balance": "品质与皮肤不改变战斗数值；平衡由角色被动/技能/升级/商店数值控制"
+  },
+  "charsTotalFilesExclPreviewsRaw": 164,
+  "charsTotalMBExclPreviewsRaw": 22.11,
+  "v41Notes": {
+    "lazySprites": "启动只等待当前角色 atlas + idle + move；attack/hurt/death/victory 在战斗或结算触发时按需加载，加载中先显示可用动作，失败自动重试一次并回退 PNG/程序化动作",
+    "webpSprites": "每个角色 sprites/{idle,move,attack,hurt,death,victory}.webp；PNG 保留为兼容回退与素材源",
+    "skinUnlock": "每个角色 3 套皮肤：前 2 套默认可用，第 3 套需该角色熟练度 Lv4 解锁（只改外观/特效/胜利动作，不改数值）",
+    "mastery": "角色熟练度 Lv1–6：Lv2 专属称号、Lv3 头像框、Lv4 第三皮肤、Lv5 进阶待机金光、Lv6 进阶胜利光效；全部为外观/收藏奖励，不提供战斗数值",
+    "victoryFx": "masteryInfo(cid).victoryFx = lv >= 6；结算胜利大立绘（es>=150）叠加金色放射光与星点"
+  }
+}

@@ -1,0 +1,10 @@
+# 构建/测试临时产物
+v45_build.html
+accept_out/
+regress_out/
+mobile_out/
+__pycache__/
+*.pyc
+node_modules/
+.playwright/
+*.log

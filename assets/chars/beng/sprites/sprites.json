@@ -1,0 +1,87 @@
+{
+  "char": "beng",
+  "cell": [
+    256,
+    256
+  ],
+  "anchor": [
+    0.5,
+    0.86
+  ],
+  "style": "Q版卡通 2.5D / 统一 256 帧尺寸 / 透明背景 / 统一粗描边与左上光照",
+  "source": "基于 battle/model.png 分件（上身/左腿/右腿）按姿态逐帧烘焙的独立序列帧",
+  "actions": {
+    "idle": {
+      "file": "sprites/idle.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 6,
+      "loop": true,
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    },
+    "move": {
+      "file": "sprites/move.png",
+      "frames": 8,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 12,
+      "loop": true,
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    },
+    "attack": {
+      "file": "sprites/attack.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    },
+    "hurt": {
+      "file": "sprites/hurt.png",
+      "frames": 4,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    },
+    "death": {
+      "file": "sprites/death.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 8,
+      "loop": false,
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    },
+    "victory": {
+      "file": "sprites/victory.png",
+      "frames": 6,
+      "frameW": 256,
+      "frameH": 256,
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    }
+  }
+}
